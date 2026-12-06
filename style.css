@@ -70,7 +70,7 @@ progress::-moz-progress-bar { background: var(--red); }
 
 @media (max-width: 720px) {
   .map { top: auto; bottom: calc(max(12px, env(safe-area-inset-bottom)) + 150px); right: 12px; width: 150px; height: 70px; }
-  .pill.ghost { display: none; }
+  .top .pill.ghost { display: none; }
   .panel { left: 8px; right: 8px; width: auto; bottom: max(8px, env(safe-area-inset-bottom)); }
   .has-joy .panel { padding-right: 136px; }
   .desc { display: none; }
@@ -79,3 +79,10 @@ progress::-moz-progress-bar { background: var(--red); }
   .top-actions .select select { max-width: 150px; }
   #joystick { bottom: calc(max(8px, env(safe-area-inset-bottom)) + 14px); right: 18px; }
 }
+
+/* splat walk */
+.steps { position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); display: flex; gap: 8px; z-index: 6; }
+@media (max-width: 700px) { .steps { right: 50%; transform: translateX(50%); bottom: calc(84px + env(safe-area-inset-bottom)); } body:not(.panel-closed) .steps { display: none; } }
+#door-label { position: fixed; left: 0; top: 0; z-index: 5; pointer-events: none; padding: 5px 10px; border-radius: 8px; background: rgba(20,23,27,0.78); color: #fff; font: 600 13px/1.2 system-ui, sans-serif; white-space: nowrap; }
+#fade { position: fixed; inset: 0; background: #14171b; opacity: 0; pointer-events: none; transition: opacity .25s ease; z-index: 7; }
+#fade.on { opacity: 1; }

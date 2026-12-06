@@ -7,7 +7,7 @@
 <title>Prime Service · 3D-прогулка и дизайн пола</title>
 <meta name="description" content="Пройдитесь по автосервису Prime Service и примерьте дизайн пола от Natural Floor.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b3c53'/%3E%3Cpath d='M6 24 16 6h4L10 24z' fill='%23b3262f'/%3E%3Cpath d='M13 24 23 6h3L16 24z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main id="scene" aria-label="3D-прогулка по автосервису Prime Service"></main>
@@ -22,7 +22,6 @@
       <select id="places"><option value="" hidden selected>Точки</option></select>
     </label>
     <button id="tour" class="pill">Экскурсия</button>
-    <button id="quality" class="pill ghost">Качество: высокое</button>
   </div>
 </header>
 
@@ -46,12 +45,17 @@
   <label class="select wide"><span class="sr">Другие варианты</span><select id="catalog"></select></label>
 </section>
 
-<div id="joystick" hidden aria-label="Джойстик: идти"><div id="knob"></div></div>
+<nav class="steps" aria-label="Шаги">
+  <button id="step-back" class="pill ghost" aria-label="Шаг назад">‹ Назад</button>
+  <button id="step-fwd" class="pill" aria-label="Шаг вперёд">Вперёд ›</button>
+</nav>
+<div id="door-label" hidden></div>
+<div id="fade"></div>
 
 <div id="hint" hidden>
   <b>Как ходить</b>
-  <span class="desk">Тяните мышью, чтобы осмотреться. Нажимайте на стрелки на полу или на любое место пола. Клавиши W A S D, колесо приближает.</span>
-  <span class="touch">Ведите пальцем, чтобы осмотреться. Нажимайте на стрелки на полу, чтобы идти. Двумя пальцами можно приблизить.</span>
+  <span class="desk">Тяните мышью, чтобы осмотреться. Нажимайте на стрелки на полу или кнопки «Вперёд» и «Назад». Стрелки на клавиатуре тоже работают.</span>
+  <span class="touch">Ведите пальцем, чтобы осмотреться. Нажимайте на стрелки на полу или кнопки внизу, чтобы идти.</span>
 </div>
 
 <div id="loading" role="status">
@@ -61,6 +65,6 @@
     <progress id="load-progress" max="100" value="0"></progress>
   </div>
 </div>
-<script type="module" src="app.js?v=3"></script>
+<script type="module" src="app.js?v=5"></script>
 </body>
 </html>
