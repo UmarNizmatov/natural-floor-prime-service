@@ -35,6 +35,8 @@ select option, select optgroup { color: #111; }
 .handle { display: block; width: 100%; height: 14px; border: 0; background: none; cursor: pointer; padding: 0; }
 .handle span { display: block; width: 40px; height: 4px; margin: 4px auto; border-radius: 4px; background: rgba(255, 255, 255, 0.3); }
 .panel-closed .panel { transform: translateY(calc(100% - 64px)); }
+.panel > .desc, .panel > .chips, .panel > .select { transition: opacity 0.25s; }
+.panel-closed .panel > .desc, .panel-closed .panel > .chips, .panel-closed .panel > .select { opacity: 0; visibility: hidden; }
 .row.head { display: flex; align-items: center; gap: 10px; }
 .title { flex: 1; min-width: 0; }
 #design-group { margin: 0; color: var(--muted); font-size: 12px; }
