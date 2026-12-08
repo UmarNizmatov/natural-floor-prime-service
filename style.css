@@ -81,3 +81,4 @@ progress::-moz-progress-bar { background: var(--red); }
   .top-actions .select select { max-width: 150px; }
   #joystick { bottom: calc(max(8px, env(safe-area-inset-bottom)) + 14px); right: 18px; }
 }
+.brand .nf-by { font-size: 11px; color: inherit; opacity: 0.6; text-decoration: none; white-space: nowrap; }
